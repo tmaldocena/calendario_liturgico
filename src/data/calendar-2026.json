@@ -7079,5 +7079,734 @@
       "misc": null
     }
   ]
+},
+    {
+  "date": "2027-01-01",
+  "weekday": { "es": "Viernes", "en": "Friday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Circuncisión del Señor y Octava de Navidad",
+        "en": "Circumcision of Our Lord and Octave of Christmas"
+      },
+      "rank": {
+        "es": "Doble de Segunda Clase",
+        "en": "Double of the Second Class"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": "Día de Precepto"
+    }
+  ]
+},
+{
+  "date": "2027-01-02",
+  "weekday": { "es": "Sábado", "en": "Saturday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Octava de San Esteban Protomártir",
+        "en": "Octave of Saint Stephen the Protomartyr"
+      },
+      "rank": {
+        "es": "Simple",
+        "en": "Simple"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-03",
+  "weekday": { "es": "Domingo", "en": "Sunday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Santísimo Nombre de Jesús",
+        "en": "Most Holy Name of Jesus"
+      },
+      "rank": {
+        "es": "Doble de Segunda Clase",
+        "en": "Double of the Second Class"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    },
+    {
+      "title": {
+        "es": "Octava de San Juan Apóstol y Evangelista",
+        "en": "Octave of Saint John, Apostle and Evangelist"
+      },
+      "rank": null,
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-04",
+  "weekday": { "es": "Lunes", "en": "Monday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Octava de los Santos Inocentes",
+        "en": "Octave of the Holy Innocents"
+      },
+      "rank": {
+        "es": "Simple",
+        "en": "Simple"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-05",
+  "weekday": { "es": "Martes", "en": "Tuesday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Vigilia de la Epifanía",
+        "en": "Vigil of the Epiphany"
+      },
+      "rank": {
+        "es": "Semidoble",
+        "en": "Semi-double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    },
+    {
+      "title": {
+        "es": "Conmemoración: San Telésforo, Papa y Mártir",
+        "en": "Commemoration: Saint Telesphorus, Pope and Martyr"
+      },
+      "rank": null,
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-06",
+  "weekday": { "es": "Miércoles", "en": "Wednesday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Epifanía del Señor",
+        "en": "Epiphany of the Lord"
+      },
+      "rank": {
+        "es": "Doble de Primera Clase",
+        "en": "Double of the First Class"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": "Día de Precepto"
+    }
+  ]
+},
+{
+  "date": "2027-01-07",
+  "weekday": { "es": "Jueves", "en": "Thursday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Segundo día dentro de la Octava de la Epifanía",
+        "en": "Second Day within the Octave of the Epiphany"
+      },
+      "rank": {
+        "es": "Semidoble",
+        "en": "Semi-double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-08",
+  "weekday": { "es": "Viernes", "en": "Friday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Tercer día dentro de la Octava de la Epifanía",
+        "en": "Third Day within the Octave of the Epiphany"
+      },
+      "rank": {
+        "es": "Semidoble",
+        "en": "Semi-double"
+      },
+      "color": null,
+      "fasting": "abstinence",
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-09",
+  "weekday": { "es": "Sábado", "en": "Saturday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Cuarto día dentro de la Octava de la Epifanía",
+        "en": "Fourth Day within the Octave of the Epiphany"
+      },
+      "rank": {
+        "es": "Semidoble",
+        "en": "Semi-double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-10",
+  "weekday": { "es": "Domingo", "en": "Sunday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "La Sagrada Familia",
+        "en": "The Holy Family"
+      },
+      "rank": {
+        "es": "Doble Mayor",
+        "en": "Greater Double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    },
+    {
+      "title": {
+        "es": "Conmemoración del Domingo después de Epifanía y del quinto día dentro de la Octava de la Epifanía",
+        "en": "Commemoration of the Sunday after Epiphany and the Fifth Day within the Octave of the Epiphany"
+      },
+      "rank": null,
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-11",
+  "weekday": { "es": "Lunes", "en": "Monday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Sexto día dentro de la Octava de la Epifanía",
+        "en": "Sixth Day within the Octave of the Epiphany"
+      },
+      "rank": {
+        "es": "Semidoble",
+        "en": "Semi-double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    },
+    {
+      "title": {
+        "es": "Conmemoración: San Higinio, Papa y Mártir",
+        "en": "Commemoration: Saint Hyginus, Pope and Martyr"
+      },
+      "rank": null,
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-12",
+  "weekday": { "es": "Martes", "en": "Tuesday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Séptimo día dentro de la Octava de la Epifanía",
+        "en": "Seventh Day within the Octave of the Epiphany"
+      },
+      "rank": {
+        "es": "Semidoble",
+        "en": "Semi-double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-13",
+  "weekday": { "es": "Miércoles", "en": "Wednesday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Octava de la Epifanía",
+        "en": "Octave of the Epiphany"
+      },
+      "rank": {
+        "es": "Doble mayor",
+        "en": "Greater Double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    },
+    {
+      "title": {
+        "es": "Conmemoración del Bautismo de NSJC",
+        "en": "Commemoration of the Baptism of Our Lord Jesus Christ"
+      },
+      "rank": null,
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-14",
+  "weekday": { "es": "Jueves", "en": "Thursday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "San Hilario, Obispo Confesor, Doctor de la Iglesia",
+        "en": "Saint Hilary, Bishop, Confessor and Doctor of the Church"
+      },
+      "rank": {
+        "es": "Doble",
+        "en": "Double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    },
+    {
+      "title": {
+        "es": "Conmemoración: San Félix",
+        "en": "Commemoration: Saint Felix"
+      },
+      "rank": null,
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-15",
+  "weekday": { "es": "Viernes", "en": "Friday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "San Pablo el Primer Ermitaño y Confesor",
+        "en": "Saint Paul the First Hermit and Confessor"
+      },
+      "rank": {
+        "es": "Doble",
+        "en": "Double"
+      },
+      "color": null,
+      "fasting": "abstinence",
+      "misc": null
+    },
+    {
+      "title": {
+        "es": "Conmemoración: San Mauro Abad",
+        "en": "Commemoration: Saint Maurus, Abbot"
+      },
+      "rank": null,
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-16",
+  "weekday": { "es": "Sábado", "en": "Saturday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "San Marcelo, Papa y Mártir",
+        "en": "Saint Marcellus, Pope and Martyr"
+      },
+      "rank": {
+        "es": "Semidoble",
+        "en": "Semi-double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-17",
+  "weekday": { "es": "Domingo", "en": "Sunday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Segundo Domingo después de la Epifanía",
+        "en": "Second Sunday after Epiphany"
+      },
+      "rank": {
+        "es": "Semidoble",
+        "en": "Semi-double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    },
+    {
+      "title": {
+        "es": "Conmemoración: San Antonio Abad",
+        "en": "Commemoration: Saint Anthony, Abbot"
+      },
+      "rank": null,
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-18",
+  "weekday": { "es": "Lunes", "en": "Monday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Cátedra de San Pedro en Roma",
+        "en": "Chair of Saint Peter at Rome"
+      },
+      "rank": {
+        "es": "Doble mayor",
+        "en": "Greater Double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    },
+    {
+      "title": {
+        "es": "Conmemoración: Santa Prisca, Virgen y Mártir",
+        "en": "Commemoration: Saint Prisca, Virgin and Martyr"
+      },
+      "rank": null,
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-19",
+  "weekday": { "es": "Martes", "en": "Tuesday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Los Santos Mártires Mario, Marta, Audifaz y Ábaco",
+        "en": "The Holy Martyrs Marius, Martha, Audifax and Abachum"
+      },
+      "rank": {
+        "es": "Simple",
+        "en": "Simple"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    },
+    {
+      "title": {
+        "es": "Conmemoración: San Canuto",
+        "en": "Commemoration: Saint Canute"
+      },
+      "rank": null,
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-20",
+  "weekday": { "es": "Miércoles", "en": "Wednesday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Los Mártires San Fabián y San Sebastián",
+        "en": "The Martyrs Saints Fabian and Sebastian"
+      },
+      "rank": {
+        "es": "Doble",
+        "en": "Double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-21",
+  "weekday": { "es": "Jueves", "en": "Thursday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Santa Inés, Virgen y Mártir",
+        "en": "Saint Agnes, Virgin and Martyr"
+      },
+      "rank": {
+        "es": "Doble",
+        "en": "Double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-22",
+  "weekday": { "es": "Viernes", "en": "Friday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Los Santos Mártires Vicente y Anastasio",
+        "en": "The Holy Martyrs Vincent and Anastasius"
+      },
+      "rank": {
+        "es": "Semidoble",
+        "en": "Semi-double"
+      },
+      "color": null,
+      "fasting": "abstinence",
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-23",
+  "weekday": { "es": "Sábado", "en": "Saturday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Tercer Domingo después de Epifanía (Domingo anticipado)",
+        "en": "Third Sunday after Epiphany (Anticipated Sunday)"
+      },
+      "rank": {
+        "es": "Semidoble",
+        "en": "Semi-double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": "Domingo anticipado"
+    },
+    {
+      "title": {
+        "es": "Conmemoración: San Raimundo de Peñafort, Confesor y Santa Emerenciana, Virgen y Mártir",
+        "en": "Commemoration: Saint Raymond of Penyafort, Confessor, and Saint Emerentiana, Virgin and Martyr"
+      },
+      "rank": null,
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-24",
+  "weekday": { "es": "Domingo", "en": "Sunday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Domingo de Septuagésima",
+        "en": "Septuagesima Sunday"
+      },
+      "rank": {
+        "es": "Semidoble",
+        "en": "Semi-double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    },
+    {
+      "title": {
+        "es": "Conmemoración: San Timoteo, Obispo y Mártir",
+        "en": "Commemoration: Saint Timothy, Bishop and Martyr"
+      },
+      "rank": null,
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-25",
+  "weekday": { "es": "Lunes", "en": "Monday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "En la conversión de San Pablo Apóstol",
+        "en": "The Conversion of Saint Paul the Apostle"
+      },
+      "rank": {
+        "es": "Doble mayor",
+        "en": "Greater Double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-26",
+  "weekday": { "es": "Martes", "en": "Tuesday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "San Policarpo, Obispo y Mártir",
+        "en": "Saint Polycarp, Bishop and Martyr"
+      },
+      "rank": {
+        "es": "Doble",
+        "en": "Double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-27",
+  "weekday": { "es": "Miércoles", "en": "Wednesday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "San Juan Crisóstomo, Obispo, Confesor y Doctor de la Iglesia",
+        "en": "Saint John Chrysostom, Bishop, Confessor and Doctor of the Church"
+      },
+      "rank": {
+        "es": "Doble",
+        "en": "Double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-28",
+  "weekday": { "es": "Jueves", "en": "Thursday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "San Pedro Nolasco, Confesor",
+        "en": "Saint Peter Nolasco, Confessor"
+      },
+      "rank": {
+        "es": "Doble",
+        "en": "Double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    },
+    {
+      "title": {
+        "es": "Conmemoración: Octava de Santa Inés, Virgen y Mártir",
+        "en": "Commemoration: Octave of Saint Agnes, Virgin and Martyr"
+      },
+      "rank": null,
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-29",
+  "weekday": { "es": "Viernes", "en": "Friday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "San Francisco de Sales, Obispo, Confesor y Doctor de la Iglesia",
+        "en": "Saint Francis de Sales, Bishop, Confessor and Doctor of the Church"
+      },
+      "rank": {
+        "es": "Doble",
+        "en": "Double"
+      },
+      "color": null,
+      "fasting": "abstinence",
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-30",
+  "weekday": { "es": "Sábado", "en": "Saturday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Santa Martina, Virgen y Mártir",
+        "en": "Saint Martina, Virgin and Martyr"
+      },
+      "rank": {
+        "es": "Semidoble",
+        "en": "Semi-double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
+},
+{
+  "date": "2027-01-31",
+  "weekday": { "es": "Domingo", "en": "Sunday" },
+  "celebrations": [
+    {
+      "title": {
+        "es": "Domingo de Sexagésima",
+        "en": "Sexagesima Sunday"
+      },
+      "rank": {
+        "es": "Semidoble",
+        "en": "Semi-double"
+      },
+      "color": null,
+      "fasting": null,
+      "misc": null
+    },
+    {
+      "title": {
+        "es": "Conmemoración: San Juan Bosco, Confesor",
+        "en": "Commemoration: Saint John Bosco, Confessor"
+      },
+      "rank": null,
+      "color": null,
+      "fasting": null,
+      "misc": null
+    }
+  ]
 }
 ]
