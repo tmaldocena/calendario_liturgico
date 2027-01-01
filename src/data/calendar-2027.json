@@ -820,5 +820,761 @@
         "misc": null
       }
     ]
+  },
+  {
+    "date": "2027-02-01",
+    "weekday": {
+      "es": "Lunes",
+      "en": "Monday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "San Ignacio, Obispo y Mártir",
+          "en": "Saint Ignatius, Bishop and Martyr"
+        },
+        "rank": {
+          "es": "Doble",
+          "en": "Double"
+        },
+        "color": null,
+        "fasting": null,
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-02",
+    "weekday": {
+      "es": "Martes",
+      "en": "Tuesday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "En la Purificación de la Santísima Virgen María",
+          "en": "Purification of the Blessed Virgin Mary"
+        },
+        "rank": {
+          "es": "Doble de Segunda Clase",
+          "en": "Double of the Second Class"
+        },
+        "color": null,
+        "fasting": null,
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-03",
+    "weekday": {
+      "es": "Miércoles",
+      "en": "Wednesday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "San Blas, Obispo y Mártir",
+          "en": "Saint Blaise, Bishop and Martyr"
+        },
+        "rank": {
+          "es": "Simple",
+          "en": "Simple"
+        },
+        "color": null,
+        "fasting": null,
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-04",
+    "weekday": {
+      "es": "Jueves",
+      "en": "Thursday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "San Andrés Corsini, Obispo y Confesor",
+          "en": "Saint Andrew Corsini, Bishop and Confessor"
+        },
+        "rank": {
+          "es": "Doble",
+          "en": "Double"
+        },
+        "color": null,
+        "fasting": null,
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-05",
+    "weekday": {
+      "es": "Viernes",
+      "en": "Friday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Santa Ágata, Virgen y Mártir",
+          "en": "Saint Agatha, Virgin and Martyr"
+        },
+        "rank": {
+          "es": "Doble",
+          "en": "Double"
+        },
+        "color": null,
+        "fasting": "abstinence",
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-06",
+    "weekday": {
+      "es": "Sábado",
+      "en": "Saturday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "San Tito, Obispo y Confesor",
+          "en": "Saint Titus, Bishop and Confessor"
+        },
+        "rank": {
+          "es": "Doble",
+          "en": "Double"
+        },
+        "color": null,
+        "fasting": null,
+        "misc": null
+      },
+      {
+        "title": {
+          "es": "Conmemoración: Santa Dorotea, Virgen y Mártir",
+          "en": "Commemoration: Saint Dorothy, Virgin and Martyr"
+        },
+        "rank": null,
+        "color": null,
+        "fasting": null,
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-07",
+    "weekday": {
+      "es": "Domingo",
+      "en": "Sunday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Domingo de Quinquagésima",
+          "en": "Quinquagesima Sunday"
+        },
+        "rank": {
+          "es": "Semidoble",
+          "en": "Semi-double"
+        },
+        "color": null,
+        "fasting": null,
+        "misc": null
+      },
+      {
+        "title": {
+          "es": "Conmemoración: San Romualdo, Abad",
+          "en": "Commemoration: Saint Romuald, Abbot"
+        },
+        "rank": null,
+        "color": null,
+        "fasting": null,
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-08",
+    "weekday": {
+      "es": "Lunes",
+      "en": "Monday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "San Juan de Mata, Confesor",
+          "en": "Saint John of Matha, Confessor"
+        },
+        "rank": {
+          "es": "Doble",
+          "en": "Double"
+        },
+        "color": null,
+        "fasting": null,
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-09",
+    "weekday": {
+      "es": "Martes",
+      "en": "Tuesday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "San Cirilo, Obispo de Alejandría, Confesor y Doctor de la Iglesia",
+          "en": "Saint Cyril, Bishop of Alexandria, Confessor and Doctor of the Church"
+        },
+        "rank": {
+          "es": "Doble",
+          "en": "Double"
+        },
+        "color": null,
+        "fasting": null,
+        "misc": null
+      },
+      {
+        "title": {
+          "es": "Conmemoración: Santa Apolonia, Virgen y Mártir",
+          "en": "Commemoration: Saint Apollonia, Virgin and Martyr"
+        },
+        "rank": null,
+        "color": null,
+        "fasting": null,
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-10",
+    "weekday": {
+      "es": "Miércoles",
+      "en": "Wednesday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Miércoles de Ceniza",
+          "en": "Ash Wednesday"
+        },
+        "rank": {
+          "es": "Simple",
+          "en": "Simple"
+        },
+        "color": null,
+        "fasting": "fasting_and_abstinence",
+        "misc": null
+      },
+      {
+        "title": {
+          "es": "Conmemoración: Santa Escolástica, Virgen",
+          "en": "Commemoration: Saint Scholastica, Virgin"
+        },
+        "rank": null,
+        "color": null,
+        "fasting": null,
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-11",
+    "weekday": {
+      "es": "Jueves",
+      "en": "Thursday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Feria de Cuaresma",
+          "en": "Lenten Feria"
+        },
+        "rank": null,
+        "color": null,
+        "fasting": null,
+        "misc": null
+      },
+      {
+        "title": {
+          "es": "En la aparición de la Santísima Virgen María en Lourdes",
+          "en": "Apparition of the Blessed Virgin Mary at Lourdes"
+        },
+        "rank": {
+          "es": "Doble Mayor",
+          "en": "Greater Double"
+        },
+        "color": null,
+        "fasting": "fasting",
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-12",
+    "weekday": {
+      "es": "Viernes",
+      "en": "Friday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Feria de Cuaresma",
+          "en": "Lenten Feria"
+        },
+        "rank": null,
+        "color": null,
+        "fasting": null,
+        "misc": null
+      },
+      {
+        "title": {
+          "es": "Santos Siete Fundadores de la Orden de los Siervos de Dios BMV",
+          "en": "Seven Holy Founders of the Order of the Servites of the Blessed Virgin Mary"
+        },
+        "rank": {
+          "es": "Doble",
+          "en": "Double"
+        },
+        "color": null,
+        "fasting": "fasting_and_abstinence",
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-13",
+    "weekday": {
+      "es": "Sábado",
+      "en": "Saturday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Sábado después del Miércoles de Ceniza",
+          "en": "Saturday after Ash Wednesday"
+        },
+        "rank": {
+          "es": "Simple",
+          "en": "Simple"
+        },
+        "color": null,
+        "fasting": "fasting_and_abstinence",
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-14",
+    "weekday": {
+      "es": "Domingo",
+      "en": "Sunday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Domingo I de Cuaresma",
+          "en": "First Sunday of Lent"
+        },
+        "rank": {
+          "es": "Semidoble",
+          "en": "Semi-double"
+        },
+        "color": null,
+        "fasting": null,
+        "misc": null
+      },
+      {
+        "title": {
+          "es": "Conmemoración: San Valentín, Sacerdote y Mártir",
+          "en": "Commemoration: Saint Valentine, Priest and Martyr"
+        },
+        "rank": null,
+        "color": null,
+        "fasting": null,
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-15",
+    "weekday": {
+      "es": "Lunes",
+      "en": "Monday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Lunes dentro de la primera semana de Cuaresma",
+          "en": "Monday within the First Week of Lent"
+        },
+        "rank": {
+          "es": "Simple",
+          "en": "Simple"
+        },
+        "color": null,
+        "fasting": "fasting",
+        "misc": null
+      },
+      {
+        "title": {
+          "es": "Conmemoración: Santos Faustino y Jovita",
+          "en": "Commemoration: Saints Faustinus and Jovita"
+        },
+        "rank": null,
+        "color": null,
+        "fasting": null,
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-16",
+    "weekday": {
+      "es": "Martes",
+      "en": "Tuesday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Martes dentro de la primera semana de Cuaresma",
+          "en": "Tuesday within the First Week of Lent"
+        },
+        "rank": {
+          "es": "Simple",
+          "en": "Simple"
+        },
+        "color": null,
+        "fasting": "fasting",
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-17",
+    "weekday": {
+      "es": "Miércoles",
+      "en": "Wednesday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Miércoles de las Cuatro Témporas de Cuaresma",
+          "en": "Lenten Ember Wednesday"
+        },
+        "rank": {
+          "es": "Simple",
+          "en": "Simple"
+        },
+        "color": null,
+        "fasting": "fasting_and_abstinence",
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-18",
+    "weekday": {
+      "es": "Jueves",
+      "en": "Thursday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Jueves dentro de la primera semana de Cuaresma",
+          "en": "Thursday within the First Week of Lent"
+        },
+        "rank": {
+          "es": "Simple",
+          "en": "Simple"
+        },
+        "color": null,
+        "fasting": "fasting",
+        "misc": null
+      },
+      {
+        "title": {
+          "es": "Conmemoración: San Simeón, Obispo y Mártir",
+          "en": "Commemoration: Saint Simeon, Bishop and Martyr"
+        },
+        "rank": null,
+        "color": null,
+        "fasting": null,
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-19",
+    "weekday": {
+      "es": "Viernes",
+      "en": "Friday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Viernes de Témporas de Cuaresma",
+          "en": "Lenten Ember Friday"
+        },
+        "rank": {
+          "es": "Simple",
+          "en": "Simple"
+        },
+        "color": null,
+        "fasting": "fasting_and_abstinence",
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-20",
+    "weekday": {
+      "es": "Sábado",
+      "en": "Saturday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Sábado de las Cuatro Témporas",
+          "en": "Lenten Ember Saturday"
+        },
+        "rank": {
+          "es": "Simple",
+          "en": "Simple"
+        },
+        "color": null,
+        "fasting": "fasting_and_abstinence",
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-21",
+    "weekday": {
+      "es": "Domingo",
+      "en": "Sunday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Domingo II de Cuaresma",
+          "en": "Second Sunday of Lent"
+        },
+        "rank": {
+          "es": "Semidoble",
+          "en": "Semi-double"
+        },
+        "color": null,
+        "fasting": null,
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-22",
+    "weekday": {
+      "es": "Lunes",
+      "en": "Monday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Lunes dentro de la II Semana de Cuaresma",
+          "en": "Monday within the Second Week of Lent"
+        },
+        "rank": null,
+        "color": null,
+        "fasting": null,
+        "misc": null
+      },
+      {
+        "title": {
+          "es": "En la Cátedra de San Pedro Apóstol en Antioquía",
+          "en": "Chair of Saint Peter the Apostle at Antioch"
+        },
+        "rank": {
+          "es": "Doble mayor",
+          "en": "Greater Double"
+        },
+        "color": null,
+        "fasting": "fasting",
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-23",
+    "weekday": {
+      "es": "Martes",
+      "en": "Tuesday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Martes dentro de la II Semana de Cuaresma",
+          "en": "Tuesday within the Second Week of Lent"
+        },
+        "rank": null,
+        "color": null,
+        "fasting": null,
+        "misc": null
+      },
+      {
+        "title": {
+          "es": "San Pedro Damián, Obispo Confesor y Doctor de la Iglesia",
+          "en": "Saint Peter Damian, Bishop, Confessor and Doctor of the Church"
+        },
+        "rank": {
+          "es": "Doble",
+          "en": "Double"
+        },
+        "color": null,
+        "fasting": "fasting",
+        "misc": null
+      },
+      {
+        "title": {
+          "es": "Conmemoración: Vigilia de San Matías Apóstol",
+          "en": "Commemoration: Vigil of Saint Matthias the Apostle"
+        },
+        "rank": null,
+        "color": null,
+        "fasting": null,
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-24",
+    "weekday": {
+      "es": "Miércoles",
+      "en": "Wednesday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Miércoles dentro de la II Semana de Cuaresma",
+          "en": "Wednesday within the Second Week of Lent"
+        },
+        "rank": null,
+        "color": null,
+        "fasting": "fasting",
+        "misc": null
+      },
+      {
+        "title": {
+          "es": "San Matías Apóstol",
+          "en": "Saint Matthias the Apostle"
+        },
+        "rank": {
+          "es": "Doble de Segunda Clase",
+          "en": "Double of the Second Class"
+        },
+        "color": null,
+        "fasting": null,
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-25",
+    "weekday": {
+      "es": "Jueves",
+      "en": "Thursday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Jueves dentro de la II Semana de Cuaresma",
+          "en": "Thursday within the Second Week of Lent"
+        },
+        "rank": {
+          "es": "Simple",
+          "en": "Simple"
+        },
+        "color": null,
+        "fasting": "fasting",
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-26",
+    "weekday": {
+      "es": "Viernes",
+      "en": "Friday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Viernes dentro de la II Semana de Cuaresma",
+          "en": "Friday within the Second Week of Lent"
+        },
+        "rank": {
+          "es": "Simple",
+          "en": "Simple"
+        },
+        "color": null,
+        "fasting": "fasting_and_abstinence",
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-27",
+    "weekday": {
+      "es": "Sábado",
+      "en": "Saturday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Sábado dentro de la II Semana de Cuaresma",
+          "en": "Saturday within the Second Week of Lent"
+        },
+        "rank": {
+          "es": "Simple",
+          "en": "Simple"
+        },
+        "color": null,
+        "fasting": "fasting_and_abstinence",
+        "misc": null
+      }
+    ]
+  },
+  {
+    "date": "2027-02-28",
+    "weekday": {
+      "es": "Domingo",
+      "en": "Sunday"
+    },
+    "celebrations": [
+      {
+        "title": {
+          "es": "Domingo III de Cuaresma",
+          "en": "Third Sunday of Lent"
+        },
+        "rank": {
+          "es": "Semidoble",
+          "en": "Semi-double"
+        },
+        "color": null,
+        "fasting": null,
+        "misc": null
+      },
+      {
+        "title": {
+          "es": "Conmemoración: San Gabriel de la Virgen Dolorosa, Confesor",
+          "en": "Commemoration: Saint Gabriel of Our Lady of Sorrows, Confessor"
+        },
+        "rank": null,
+        "color": null,
+        "fasting": null,
+        "misc": null
+      }
+    ]
   }
 ]
