@@ -3,16 +3,17 @@ import calendar2027 from "./calendar-2027.json";
 
 export const calendar = [...calendar2026, ...calendar2027];
 
-export const availableMonths = Array.from(
+export const availableYears = Array.from(
   new Set(
     calendar
       .filter((d) => d.date)
-      .map((d) => {
-        const [year, month] = d.date.split("-");
-        return `${year}-${Number(month) - 1}`;
-      }),
+      .map((d) => d.date.split("-")[0]),
   ),
-).map((key) => {
-  const [year, month] = key.split("-");
-  return { year, month };
-});
+);
+
+export const availableMonths = availableYears.flatMap((year) =>
+  Array.from({ length: 12 }, (_, i) => ({
+    year,
+    month: String(i),
+  })),
+);
